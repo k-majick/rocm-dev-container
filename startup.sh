@@ -50,7 +50,7 @@ cat > /home/ubuntu/.local/share/jupyter/kernels/rocm-gpu/kernel.json << 'EOF'
   "display_name": "ROCm GPU",
   "language": "python",
   "env": {
-    "PYTHONPATH": "/workspace/rocm-pytorch/.venv/lib/python3.12/site-packages",
+    "PYTHONPATH": "/opt/venv/lib/python3.12/site-packages:/workspace/rocm-pytorch/.venv/lib/python3.12/site-packages",
     "CUDA_VISIBLE_DEVICES": "0",
     "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
     "CUDA_LAUNCH_BLOCKING": "1"
